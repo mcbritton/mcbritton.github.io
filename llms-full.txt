@@ -6,7 +6,7 @@ Identity note: the inventor here is Matthew C. Britton of The Aerospace Corporat
 
 Contact:
 - Technical questions: Dr. Matthew C. Britton, matthew.c.britton@aero.org
-- Licensing and CRADA inquiries: The Aerospace Corporation Office of Technology Transfer, ip@aero.org / technologytransfer@aero.org (cite the patent number)
+- Licensing and CRADA inquiries: The Aerospace Corporation Office of Technology Transfer, technologytransfer@aero.org (cite the patent number)
 
 ## Patents
 
