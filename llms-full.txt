@@ -1,0 +1,72 @@
+# Matthew C. Britton: Patents and Publications (complete reference)
+
+> Patents and publications of Dr. Matthew C. Britton (ORCID 0009-0003-6908-6033), Principal Engineer & Scientist at The Aerospace Corporation. Topics: space domain awareness (SDA), onboard processing of electro-optical imagery, angles-only orbit determination, telescope enclosures, and adaptive optics. All patents listed here are assigned to The Aerospace Corporation.
+
+Identity note: the inventor here is Matthew C. Britton of The Aerospace Corporation. Other inventors named "Matthew Britton" hold unrelated patents assigned to United Parcel Service of America, Inc. and Suzy, Inc.; those are not part of this record.
+
+Contact:
+- Technical questions: Dr. Matthew C. Britton, matthew.c.britton@aero.org
+- Licensing and CRADA inquiries: The Aerospace Corporation Office of Technology Transfer, ip@aero.org / technologytransfer@aero.org (cite the patent number)
+
+## Patents
+
+- [Analyzing electro-optical image, US20240111027A1](https://mcbritton.github.io/analyzingElectroOpticImage/llms.txt): Notice of Allowance mailed 2026-10-14; published 2024-04-04; Appl. No. 17/936,342, filed 2022-09-28. Inventor: Matthew C. Britton. Real-time onboard processing of rate-track telescope imagery of satellites: pixels are sorted along the known star-streak direction, turning 2D image analysis into 1D processing, and a moving-average filter along those lines locates stars and separates them from satellites. Google Patents: https://patents.google.com/patent/US20240111027A1/en
+- [Angles-only initial orbit determination technique, US20260042554A1](https://patents.google.com/patent/US20260042554A1/en): Published application, 2026-02-12; filed 2024-08-08. Inventors: Matthew C. Britton, Ronald Bloom. Method and apparatus for angles-only initial orbit determination; the algorithm finds a bounded region of candidate orbital solutions in range-range space from angles-only observations.
+- [Baffled calotte dome observation and/or communications system, US11163149B2](https://patents.google.com/patent/US11163149B2/en): Granted 2021-11-02; filed 2019-01-25. Inventor: Matthew C. Britton. Enclosure for visible or infrared telescopes, sensor systems, and lasers: the instrument sits in a calotte dome with a baffle on the opening and a window and/or filter on top of the baffle.
+
+## All publications (from ORCID 0009-0003-6908-6033, newest first)
+
+- [An Edge Computing Algorithm for Onboard Processing of Electro-Optical Imagery](https://scixplorer.org/abs/2023amos.conf...81B/abstract): 2023, Conference paper, Proceedings of the Advanced Maui Optical and Space Surveillance (AMOS) Technologies Conference. Bibcode: 2023amos.conf...81B
+- [AIROPA III: testing simulated and on-sky data](https://doi.org/10.1117/1.JATIS.8.3.039002): 2022, Journal article, Journal of Astronomical Telescopes, Instruments, and Systems. DOI: 10.1117/1.JATIS.8.3.039002; Bibcode: 2022JATIS...8c9002T
+- [The AIROPA software package: milestones for testing general relativity in the strong gravity regime with AO](https://doi.org/10.1117/12.2233872): 2016, Conference paper, Adaptive Optics Systems V. DOI: 10.1117/12.2233872; Bibcode: 2016SPIE.9909E..1OW
+- [Real time wavefront control system for the Large Synoptic Survey Telescope (LSST)](https://doi.org/10.1117/12.2055390): 2014, Conference paper, Modeling, Systems Engineering, and Project Management for Astronomy VI. DOI: 10.1117/12.2055390; Bibcode: 2014SPIE.9150E..0HA
+- [Modeling anisoplanatism in the Keck II laser guide star AO system](https://doi.org/10.1117/12.926700): 2012, Conference paper, Adaptive Optics Systems III. DOI: 10.1117/12.926700; Bibcode: 2012SPIE.8447E..24F
+- [Precision Astrometry With Adaptive Optics](https://doi.org/10.1088/0004-6256/137/1/83): 2009, Journal article, The Astronomical Journal. DOI: 10.1088/0004-6256/137/1/83; Bibcode: 2009AJ....137...83C
+- [W. M. Keck Observatory's next-generation adaptive optics facility](https://doi.org/10.1117/12.790154): 2008, Conference paper, Adaptive Optics Systems. DOI: 10.1117/12.790154; Bibcode: 2008SPIE.7015E..11W
+- [The PALM-3000 high-order adaptive optics system for Palomar Observatory](https://doi.org/10.1117/12.789777): 2008, Conference paper, Adaptive Optics Systems. DOI: 10.1117/12.789777; Bibcode: 2008SPIE.7015E..0ZB
+- [Precision astrometry with adaptive optics](https://doi.org/10.1117/12.789811): 2008, Conference paper, Adaptive Optics Systems. DOI: 10.1117/12.789811; Bibcode: 2008SPIE.7015E..0AC
+- [Getting lucky with adaptive optics: diffraction-limited resolution in the visible with current AO systems on large and small telescopes](https://doi.org/10.1117/12.788621): 2008, Conference paper, Adaptive Optics Systems. DOI: 10.1117/12.788621; Bibcode: 2008SPIE.7015E..2IL
+- [CAMERA: a compact, automated, laser adaptive optics system for small aperture telescopes](https://doi.org/10.1117/12.789973): 2008, Conference paper, Adaptive Optics Systems. DOI: 10.1117/12.789973; Bibcode: 2008SPIE.7015E..16B
+- [Mass-Dimm Setup at Palomar](https://scixplorer.org/abs/2007AAS...21011701T/abstract): 2007, Conference abstract, American Astronomical Society Meeting Abstracts #210. Bibcode: 2007AAS...21011701T
+- [The Anisoplanatic Point-Spread Function in Adaptive Optics](https://doi.org/10.1086/505547): 2006, Journal article, Publications of the Astronomical Society of the Pacific. DOI: 10.1086/505547; Bibcode: 2006PASP..118..885B
+- [PALM-3000: visible light AO on the 5.1-meter Telescope](https://doi.org/10.1117/12.674496): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.674496; Bibcode: 2006SPIE.6272E..0GD
+- [Multiple guide star tomography demonstration at Palomar observatory](https://doi.org/10.1117/12.671666): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.671666; Bibcode: 2006SPIE.6272E..5CV
+- [Evaluation of ground layer adaptive optics for the wide field optical spectrograph on the TMT](https://doi.org/10.1117/12.672578): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.672578; Bibcode: 2006SPIE.6272E..4NS
+- [Analysis of crowded field adaptive optics image data](https://doi.org/10.1117/12.672464): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.672464; Bibcode: 2006SPIE.6272E..33B
+- [Adaptive optics designs for an infrared multi-object spectrograph on TMT](https://doi.org/10.1117/12.672514): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.672514; Bibcode: 2006SPIE.6272E..0RG
+- [A conceptual design for the Thirty Meter Telescope adaptive optics systems](https://doi.org/10.1117/12.669422): 2006, Conference paper, Advances in Adaptive Optics II. DOI: 10.1117/12.669422; Bibcode: 2006SPIE.6272E..0DE
+- [Studies of Atmospheric Distortion of Optical Wavefronts with the SOAR Shack-Hartmann WFS](https://scixplorer.org/abs/2005AAS...207.2625S/abstract): 2005, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 2005AAS...207.2625S
+- [Observational Validation of LSST Image Quality Requirements](https://scixplorer.org/abs/2005AAS...207.2612A/abstract): 2005, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 2005AAS...207.2612A
+- [Astronomical Data Analysis Software and Systems XIV](https://scixplorer.org/abs/2005ASPC..347.....S/abstract): 2005, Proceedings volume, Astronomical Data Analysis Software and Systems XIV. Bibcode: 2005ASPC..347.....S
+- [Adaptive optics for the Thirty Meter Telescope](https://doi.org/10.1117/12.619915): 2005, Conference paper, Astronomical Adaptive Optics Systems and Applications II. DOI: 10.1117/12.619915; Bibcode: 2005SPIE.5903...20E
+- [A Coordinated Campaign to Characterize the Atmosphere for LSST Science](https://scixplorer.org/abs/2005AAS...207.2624C/abstract): 2005, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 2005AAS...207.2624C
+- [SLGLAO: An all-sky, wide field adaptive optics system for large aperture telescopes](https://scixplorer.org/abs/2004AAS...205.3301B/abstract): 2004, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 2004AAS...205.3301B
+- [Numerical simulations of single conjugate adaptive optics systems](https://doi.org/10.1117/12.552325): 2004, Conference paper, Advancements in Adaptive Optics. DOI: 10.1117/12.552325; Bibcode: 2004SPIE.5490..609B
+- [MILES: A new concept for wide-field UV/optical spectroscopy for the TMT project.](https://scixplorer.org/abs/2004AAS...205.3308T/abstract): 2004, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 2004AAS...205.3308T
+- [Dynamical Masses of the Binary Brown Dwarf GJ 569 Bab](https://doi.org/10.1086/424507): 2004, Journal article, The Astrophysical Journal. DOI: 10.1086/424507; Bibcode: 2004ApJ...615..958Z
+- [Arroyo](https://doi.org/10.1117/12.552316): 2004, Conference paper, Modeling and Systems Engineering for Astronomy. DOI: 10.1117/12.552316; Bibcode: 2004SPIE.5497..290B
+- [Adaptive optics requirements definition for TMT](https://doi.org/10.1117/12.552911): 2004, Conference paper, Advancements in Adaptive Optics. DOI: 10.1117/12.552911; Bibcode: 2004SPIE.5490..879D
+- [Initial concepts for CELT adaptive optics](https://doi.org/10.1117/12.459798): 2003, Conference paper, Adaptive Optical System Technologies II. DOI: 10.1117/12.459798; Bibcode: 2003SPIE.4839.1165D
+- [The Swinburne intermediate-latitude pulsar survey](https://doi.org/10.1046/j.1365-8711.2001.04637.x): 2001, Journal article, Monthly Notices of the Royal Astronomical Society. DOI: 10.1046/j.1365-8711.2001.04637.x; Bibcode: 2001MNRAS.326..358E
+- [The Orbit of the Brown Dwarf Binary Gliese 569B](https://doi.org/10.1086/322506): 2001, Journal article, The Astrophysical Journal. DOI: 10.1086/322506; Bibcode: 2001ApJ...560..390L
+- [A test of general relativity from the three-dimensional orbital geometry of a binary pulsar](https://doi.org/10.1038/35084015): 2001, Journal article, Nature. DOI: 10.1038/35084015; Bibcode: 2001Natur.412..158V
+- [Size Of the Vela Pulsar's Emission Region at 13 Centimeter Wavelength](https://doi.org/10.1086/308474): 2000, Journal article, The Astrophysical Journal. DOI: 10.1086/308474; Bibcode: 2000ApJ...531..902G
+- [Radio Astronomical Polarimetry and the Lorentz Group](https://doi.org/10.1086/308595): 2000, Journal article, The Astrophysical Journal. DOI: 10.1086/308595; Bibcode: 2000ApJ...532.1240B
+- [Pulsar Applications of the Caltech Parkes Swinburne Baseband Processing System](https://scixplorer.org/abs/2000ASPC..202..283V/abstract): 2000, Conference paper, IAU Colloquium 177: Pulsar Astronomy - 2000 and Beyond. Bibcode: 2000ASPC..202..283V
+- [Measuring the Size of the Vela Pulsar's Radio Emission Region](https://doi.org/10.48550/arXiv.astro-ph/0002090): 2000, Conference paper, IAU Colloquium 177: Pulsar Astronomy - 2000 and Beyond. DOI: 10.48550/arXiv.astro-ph/0002090; Bibcode: 2000ASPC..202..211G
+- [High Precision Timing of PSR J0437-4715](https://scixplorer.org/abs/2000ASPC..202...73B/abstract): 2000, Conference paper, IAU Colloquium 177: Pulsar Astronomy - 2000 and Beyond. Bibcode: 2000ASPC..202...73B
+- [Parallax of PSR J1744-1134 and the Local Interstellar Medium](https://doi.org/10.1086/312276): 1999, Journal article, The Astrophysical Journal Letters. DOI: 10.1086/312276; Bibcode: 1999ApJ...523L.171T
+- [Millisecond pulsar velocities](https://doi.org/10.1046/j.1365-8711.1999.02685.x): 1999, Journal article, Monthly Notices of the Royal Astronomical Society. DOI: 10.1046/j.1365-8711.1999.02685.x; Bibcode: 1999MNRAS.307..925T
+- [Scintillation and the VELA Pulsar's Magnetosphere](https://scixplorer.org/abs/1998ASPC..144..327G/abstract): 1998, Conference paper, IAU Colloquium 164: Radio Emission from Galactic and Extragalactic Compact Sources. Bibcode: 1998ASPC..144..327G
+- [Nanoarcsecond Structure of the VELA Pulsar via Interstellar Scattering](https://scixplorer.org/abs/1998AAS...192.4607G/abstract): 1998, Conference abstract, American Astronomical Society Meeting Abstracts #192. Bibcode: 1998AAS...192.4607G
+- [Interstellar Optics](https://doi.org/10.1086/306178): 1998, Journal article, The Astrophysical Journal. DOI: 10.1086/306178; Bibcode: 1998ApJ...505..928G
+- [Angular Broadening of Nearby Pulsars](https://doi.org/10.1086/311427): 1998, Journal article, The Astrophysical Journal Letters. DOI: 10.1086/311427; Bibcode: 1998ApJ...501L.101B
+- [Size of the VELA Pulsar's Radio Emission Region: 500 Kilometers](https://doi.org/10.1086/310734): 1997, Journal article, The Astrophysical Journal Letters. DOI: 10.1086/310734; Bibcode: 1997ApJ...483L..53G
+- [No Giant Pulses or Diffraction Pattern Found in Sub-microsecond Observations of PSR J0437-4715](https://scixplorer.org/abs/1997AAS...19111119K/abstract): 1997, Conference abstract, American Astronomical Society Meeting Abstracts. Bibcode: 1997AAS...19111119K
+- [Interstellar Scattering of Pulsar Radiation](https://scixplorer.org/abs/1997PhDT........29B/abstract): 1997, Ph.D. thesis, Ph.D. Thesis. Bibcode: 1997PhDT........29B
+- [An AU-Aperture Lens to Resolve the VELA Pulsar's Radio Emission Region](https://scixplorer.org/abs/1996ASPC..105..459G/abstract): 1996, Conference paper, IAU Colloquium 160: Pulsars: Problems and Progress. Bibcode: 1996ASPC..105..459G
+
+## Sources
+
+- Patent data: Google Patents records linked above.
+- Publication data: ORCID public record https://orcid.org/0009-0003-6908-6033 (retrieved 2026-12-22).
