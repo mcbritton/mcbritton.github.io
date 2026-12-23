@@ -12,11 +12,12 @@ Contact:
 
 - [Analyzing electro-optical image, US20240111027A1](https://mcbritton.github.io/analyzingElectroOpticImage/llms.txt): Notice of Allowance mailed 2026-10-14; published 2024-04-04; Appl. No. 17/936,342, filed 2022-09-28. Inventor: Matthew C. Britton. Real-time onboard processing of rate-track telescope imagery of satellites: pixels are sorted along the known star-streak direction, turning 2D image analysis into 1D processing, and a moving-average filter along those lines locates stars and separates them from satellites. Google Patents: https://patents.google.com/patent/US20240111027A1/en
 - [Angles-only initial orbit determination technique, US20260042554A1](https://patents.google.com/patent/US20260042554A1/en): Published application, 2026-02-12; filed 2024-08-08. Inventors: Matthew C. Britton, Ronald Bloom. Method and apparatus for angles-only initial orbit determination; the algorithm finds a bounded region of candidate orbital solutions in range-range space from angles-only observations.
-- [Baffled calotte dome observation and/or communications system, US11163149B2](https://patents.google.com/patent/US11163149B2/en): Granted 2021-11-02; filed 2019-01-25. Inventor: Matthew C. Britton. Enclosure for visible or infrared telescopes, sensor systems, and lasers: the instrument sits in a calotte dome with a baffle on the opening and a window and/or filter on top of the baffle.
+- [Baffled calotte dome observation and/or communications system, US11163149B2](https://patents.google.com/patent/US11163149B2/en): Granted 2021-11-02; filed 2019-01-25. Inventor: Matthew C. Britton. Enclosure for visible or infrared telescopes, sensor systems, and lasers: the instrument sits in a calotte dome with a baffle on the opening and a window and/or filter on top of the baffle. Companion paper: [An Autonomous Geographically Distributed Ground Network that Scales](https://amostech.com/TechnicalPapers/2022/Poster/Britton.pdf) (AMOS 2022), which describes Aerospace's Monocle sealed calotte-dome telescope terminal.
 
 ## Selected publications
 
 - [An Edge Computing Algorithm for Onboard Processing of Electro-Optical Imagery](https://amostech.com/TechnicalPapers/2023/Poster/Britton.pdf): Britton, Griffith & Baptista, AMOS Conference 2023 (bibcode 2023amos.conf...81B). Real-time embedded processing of rate-track imagery; on-sky demonstration on a GEO target with a 30 cm telescope and an FPGA (Zynq-7000) implementation. Companion to US20240111027A1.
+- [An Autonomous Geographically Distributed Ground Network that Scales](https://amostech.com/TechnicalPapers/2022/Poster/Britton.pdf): Britton, Mazur, Graves, Vazquez & Daw, AMOS Conference 2022. A scalable, geographically distributed network of autonomous ground electro-optical telescopes for space domain awareness; describes the Monocle calotte-dome ground terminal and its v1 prototype. Companion to US11163149B2.
 - [AIROPA III: testing simulated and on-sky data](https://doi.org/10.1117/1.JATIS.8.3.039002): JATIS 2022. PSF reconstruction for adaptive optics imaging.
 - [Real time wavefront control system for the Large Synoptic Survey Telescope (LSST)](https://doi.org/10.1117/12.2055390): SPIE 2014.
 - [Precision Astrometry With Adaptive Optics](https://doi.org/10.1088/0004-6256/137/1/83): The Astronomical Journal 2009.
@@ -27,6 +28,6 @@ Contact:
 
 ## Optional
 
-- [Complete publication list with identifiers](https://mcbritton.github.io/llms-full.txt): all 49 publications with DOIs and SciX/ADS bibcodes.
+- [Complete publication list with identifiers](https://mcbritton.github.io/llms-full.txt): all 50 publications with DOIs and SciX/ADS bibcodes.
 - [ORCID record](https://orcid.org/0009-0003-6908-6033): authoritative list of works, including the patents above.
 - [SciX / ADS author search](https://scixplorer.org/search?p=1&q=orcid%3A0009-0003-6908-6033&sort=date+desc&d=astrophysics)
