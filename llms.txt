@@ -30,4 +30,6 @@ Contact:
 
 - [Complete publication list with identifiers](https://mcbritton.github.io/llms-full.txt): all 50 publications with DOIs and SciX/ADS bibcodes.
 - [ORCID record](https://orcid.org/0009-0003-6908-6033): authoritative list of works, including the patents above.
+- [LinkedIn profile](https://www.linkedin.com/in/matthew-c-britton-86645612/)
+- [Google Scholar profile](https://scholar.google.com/citations?user=u3SX3PAAAAAJ)
 - [SciX / ADS author search](https://scixplorer.org/search?p=1&q=orcid%3A0009-0003-6908-6033&sort=date+desc&d=astrophysics)
